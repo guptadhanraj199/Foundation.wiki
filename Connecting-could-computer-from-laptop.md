@@ -6,7 +6,7 @@
 
 <img width="477" height="350" alt="image" src="https://github.com/user-attachments/assets/c52958e8-e3db-4602-9dc9-810d0fa57365" />
 
-### run putty with IP address.
+### run putty with IP address and session name.
 <img width="451" height="441" alt="image" src="https://github.com/user-attachments/assets/39d9973e-64d7-4dee-a01f-f3fc7c0534f8" />
 
 ### select the credential from auth in the SSH
