@@ -2,7 +2,7 @@
 ###open putty file from download folder
 
 <img width="255" height="142" alt="image" src="https://github.com/user-attachments/assets/5720a8dc-55d4-4c88-8352-2e238f2d8029" />
-### run the putty file
+### double click the putty file and press run
 
 <img width="477" height="350" alt="image" src="https://github.com/user-attachments/assets/c52958e8-e3db-4602-9dc9-810d0fa57365" />
 
