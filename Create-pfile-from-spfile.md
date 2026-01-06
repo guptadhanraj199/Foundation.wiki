@@ -17,8 +17,10 @@ use: show parameter file
 <img width="936" height="421" alt="image" src="https://github.com/user-attachments/assets/be7f8224-9017-478b-8fd4-4a9f1c148246" />
 
 
-# how to create parameter control file /u01/app/ctl
-<img width="952" height="441" alt="image" src="https://github.com/user-attachments/assets/259d50e4-3af4-4dee-aba1-574419aad34b" />
+# how to create parameter control file /u01/control04.ctl
+<img width="952" height="568" alt="image" src="https://github.com/user-attachments/assets/d8d637ef-9cbe-4cff-9675-e2fb80b46acd" />
 
-<img width="967" height="805" alt="image" src="https://github.com/user-attachments/assets/fc0e2689-d528-40bb-bec7-6410a9c165fb" />
+<img width="976" height="802" alt="image" src="https://github.com/user-attachments/assets/5a2f6e28-7483-403e-8bc9-07572ae60d48" />
+
+
 
