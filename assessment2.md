@@ -38,6 +38,35 @@
 
 <img width="935" height="438" alt="image" src="https://github.com/user-attachments/assets/c8497fe8-587b-4be9-90de-9efcacaf18b0" />
 
+# how to check password file location
+
+<img width="870" height="575" alt="image" src="https://github.com/user-attachments/assets/96c2b1f7-ed3c-4451-b01a-4880af2c6229" />
+
+# how to check alert log file location
+
+<img width="855" height="645" alt="image" src="https://github.com/user-attachments/assets/5301dfbb-a698-42ba-a001-1af3e518d321" />
+
+# how to check redolog file location
+
+<img width="881" height="394" alt="image" src="https://github.com/user-attachments/assets/e59e44c0-041a-4e3d-b5bb-7e242f5da1c0" />
+
+# how to drop tablespace and including datafile
+
+<img width="956" height="633" alt="image" src="https://github.com/user-attachments/assets/19808600-bb5f-4364-89cd-1e4c9ee76ea3" />
+
+# how to create pfile from spfile and spfile from pfile
+
+<img width="940" height="612" alt="image" src="https://github.com/user-attachments/assets/95580e88-cb4a-473b-99d0-d62666f8a2af" />
+
+
+
+
+
+
+
+
+
+
 
 
 
