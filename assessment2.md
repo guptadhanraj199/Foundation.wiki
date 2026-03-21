@@ -30,6 +30,18 @@
 
 <img width="920" height="446" alt="image" src="https://github.com/user-attachments/assets/03619e28-e797-46fd-b18c-104bfbfd9b0f" />
 
+# how to check datafile location
+
+<img width="922" height="663" alt="image" src="https://github.com/user-attachments/assets/818f8145-b3b8-4db4-95a2-29882b4c5cb9" />
+
+# how to check control file location
+
+<img width="935" height="438" alt="image" src="https://github.com/user-attachments/assets/c8497fe8-587b-4be9-90de-9efcacaf18b0" />
+
+
+
+
+
 
 
 
