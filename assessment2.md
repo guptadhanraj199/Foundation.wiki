@@ -8,7 +8,39 @@
 
 # how to check process up/running
 
-<img width="750" height="582" alt="image" src="https://github.com/user-attachments/assets/4abb24bb-704c-46ad-b092-5fe983cb8470" />
+<img width="935" height="650" alt="image" src="https://github.com/user-attachments/assets/796df45e-4c25-404f-aa16-463ec9c6febc" />
+
+# how to check Tablespace size
+
+<img width="1052" height="562" alt="image" src="https://github.com/user-attachments/assets/c0baf4a1-8f09-4a30-ad5a-34366fda0176" />
+
+# how to resize datafile
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/6e720cf5-b751-448f-82fc-605be7e7e2d5" />
+
+# how to offline database
+
+<img width="758" height="720" alt="image" src="https://github.com/user-attachments/assets/d0e4cfcc-9759-4097-9cd9-2338687d0919" />
+
+# how to change processes parameter value
+
+<img width="932" height="498" alt="image" src="https://github.com/user-attachments/assets/aef25334-14c5-45fa-96e4-c7f45e7878d3" />
+
+# how to check archive location
+
+<img width="920" height="446" alt="image" src="https://github.com/user-attachments/assets/03619e28-e797-46fd-b18c-104bfbfd9b0f" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
