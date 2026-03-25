@@ -58,6 +58,33 @@
 
 <img width="940" height="612" alt="image" src="https://github.com/user-attachments/assets/95580e88-cb4a-473b-99d0-d62666f8a2af" />
 
+# how to check maxsize of the datafile
+
+<img width="1127" height="555" alt="image" src="https://github.com/user-attachments/assets/547cb4a0-c73a-4cef-b970-9e2bd116caf2" />
+
+# how to check bigfile Tablespace
+
+<img width="1127" height="706" alt="image" src="https://github.com/user-attachments/assets/ed7ccc41-2f18-46ba-b51e-dc8d485e21b5" />
+
+# how to create temporary tablespace
+
+# how to create undo tablespace
+
+# how to start database nomount
+<img width="641" height="273" alt="image" src="https://github.com/user-attachments/assets/1ce343af-d1b8-496a-b65e-c77ff41040de" />
+
+# how to start database mount
+<img width="735" height="337" alt="image" src="https://github.com/user-attachments/assets/693602b9-d718-4be7-ae50-69c252395ad8" />
+
+
+
+
+
+# how to switch logfile
+
+<img width="1023" height="327" alt="image" src="https://github.com/user-attachments/assets/a642e3a7-a23e-49be-9e85-f23ec882c12a" />
+
+
 
 
 
