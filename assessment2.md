@@ -76,13 +76,11 @@
 # how to start database mount
 <img width="735" height="337" alt="image" src="https://github.com/user-attachments/assets/693602b9-d718-4be7-ae50-69c252395ad8" />
 
-
-
-
-
 # how to switch logfile
 
 <img width="1023" height="327" alt="image" src="https://github.com/user-attachments/assets/a642e3a7-a23e-49be-9e85-f23ec882c12a" />
+
+
 
 
 
