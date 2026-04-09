@@ -80,6 +80,23 @@
 
 <img width="1023" height="327" alt="image" src="https://github.com/user-attachments/assets/a642e3a7-a23e-49be-9e85-f23ec882c12a" />
 
+# create tablespace myprod and datafile myprod01.dbf
+
+<img width="1041" height="300" alt="image" src="https://github.com/user-attachments/assets/bd5e861e-ab69-4a77-bdf6-1c52f142a18e" />
+
+# create user SHA
+
+<img width="546" height="235" alt="image" src="https://github.com/user-attachments/assets/1927e05f-0ddd-4447-bafb-ee6529e1ae08" />
+
+
+# give quota 2GB to sha
+
+<img width="518" height="172" alt="image" src="https://github.com/user-attachments/assets/fadcce79-b1f2-4923-8a8e-6a90dd28ef38" />
+
+# increase the quota size 
+
+<img width="560" height="210" alt="image" src="https://github.com/user-attachments/assets/ea5786e5-3041-48b6-bbc6-dbb3175379aa" />
+
 
 
 
