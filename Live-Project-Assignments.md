@@ -1,4 +1,4 @@
-PARAMETER & PASSWORDFILE:
+**PARAMETER & PASSWORDFILE:**
 
 * Create pfile from spfile to location '/home/oracle/init<sid.ora>'
 <img width="695" height="162" alt="image" src="https://github.com/user-attachments/assets/f21b6cf9-8217-47d9-8569-926537c281b0" />
@@ -36,3 +36,27 @@ DEFERRED → changes apply only to new sessions
 FALSE → cannot be changed dynamically; requires database restart
 
 <img width="946" height="632" alt="image" src="https://github.com/user-attachments/assets/a5bd18f9-42b8-4f97-9850-9ebdc3150f23" />
+
+**PROCESS & SESSION:**
+* How to check total/active/inactive session?
+Total Sessions
+select count(*) as total_session from v$session;
+Inactive Sessions
+code: select count(*) as inactive_session from v$session where status='INACTIVE';
+Active Sessions
+<img width="945" height="245" alt="image" src="https://github.com/user-attachments/assets/948497b5-4de3-40ac-80f0-d56bdf35dbf4" />
+
+* How to identify and kill inactive session?
+SQL> select sid,username,status,machine,program from v$session where status='INACTIVE';
+
+SQL> select sid,serial#,username,status,program from v$session where status='INACTIVE' and username is not null;
+
+<img width="945" height="245" alt="image" src="https://github.com/user-attachments/assets/948497b5-4de3-40ac-80f0-d56bdf35dbf4" />
+
+* How to kill multiple inactive session via script?
+* Commands to check blocking session?
+* How to increase process parameters?
+
+
+
+
