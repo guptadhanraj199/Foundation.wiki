@@ -67,7 +67,13 @@ alter system set processes=500 scope=spfile;
 * How to set recovery file destination to '/u01/app/oracle/FRA'
 * How to set recovery file destination Size to 8900MB.
 * How to enable archivelog?
+alter database noarchivelog;
+<img width="725" height="647" alt="image" src="https://github.com/user-attachments/assets/e15ff9f4-e5a2-49f6-80a2-7899e41cf7b3" />
+
 * How to disable archivelog?
+alter database archivelog;
+<img width="725" height="647" alt="image" src="https://github.com/user-attachments/assets/d44c6c7b-9ac2-4140-bdd1-b48dda4a27ed" />
+
 * How to Check size of archive generation per day ?
 * How to check FRA Usage?
 
