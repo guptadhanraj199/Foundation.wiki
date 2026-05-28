@@ -15,8 +15,24 @@ not done doubt in this
 <img width="920" height="706" alt="image" src="https://github.com/user-attachments/assets/6914d9d2-e67f-4ce4-949d-98c2b6d7a170" />
 
 * How to change specific parameters with Scope=both/spfile/memory?
+alter system set processes= 400 scope=both;
+alter system set processes= 400 scope=spfile;
+alter system set processes= 400 scope=memory;
 
+<img width="578" height="111" alt="image" src="https://github.com/user-attachments/assets/56b82330-1341-41fc-a413-d14c5e28e2fa" />
 
 * How to check which parameter files required DB bounce for the changes to get reflected?
+select name,value,issys_modifiable from v$parameter where issys_modifiable='FALSE';
+<img width="942" height="652" alt="image" src="https://github.com/user-attachments/assets/240ca48c-cd75-4b25-b0c5-4c26d3010b79" />
+
 * How to check which parameter files which can be change dynamically ?
+select name,value,issys_modifiable from v$parameter where issys_modifiable='IMMEDIATE';
+<img width="940" height="607" alt="image" src="https://github.com/user-attachments/assets/15b33415-09e1-463e-a55b-d82557a9a48a" />
+
 * How to check which parameter files cannot be changed?
+select name,value,issys_modifiable from v$parameter where issys_modifiable='FALSE'
+IMMEDIATE → can be changed immediately with ALTER SYSTEM
+DEFERRED → changes apply only to new sessions
+FALSE → cannot be changed dynamically; requires database restart
+
+<img width="946" height="632" alt="image" src="https://github.com/user-attachments/assets/a5bd18f9-42b8-4f97-9850-9ebdc3150f23" />
