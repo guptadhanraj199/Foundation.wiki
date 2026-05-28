@@ -38,6 +38,7 @@ FALSE → cannot be changed dynamically; requires database restart
 <img width="946" height="632" alt="image" src="https://github.com/user-attachments/assets/a5bd18f9-42b8-4f97-9850-9ebdc3150f23" />
 
 **PROCESS & SESSION:**
+
 * How to check total/active/inactive session?
 Total Sessions
 select count(*) as total_session from v$session;
@@ -55,7 +56,20 @@ SQL> select sid,serial#,username,status,program from v$session where status='INA
 
 * How to kill multiple inactive session via script?
 * Commands to check blocking session?
+
 * How to increase process parameters?
+alter system set processes=500 scope=spfile;
+
+<img width="686" height="292" alt="image" src="https://github.com/user-attachments/assets/12382b95-545a-4905-850f-48039a77e4b4" />
+
+**ARCHIVELOG**
+
+* How to set recovery file destination to '/u01/app/oracle/FRA'
+* How to set recovery file destination Size to 8900MB.
+* How to enable archivelog?
+* How to disable archivelog?
+* How to Check size of archive generation per day ?
+* How to check FRA Usage?
 
 
 
