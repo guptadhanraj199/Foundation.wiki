@@ -14,8 +14,9 @@ not done doubt in this
 * How to check all parameters associated with database?
 <img width="920" height="706" alt="image" src="https://github.com/user-attachments/assets/6914d9d2-e67f-4ce4-949d-98c2b6d7a170" />
 
-
 * How to change specific parameters with Scope=both/spfile/memory?
+
+
 * How to check which parameter files required DB bounce for the changes to get reflected?
 * How to check which parameter files which can be change dynamically ?
 * How to check which parameter files cannot be changed?
