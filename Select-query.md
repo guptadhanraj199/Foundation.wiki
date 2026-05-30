@@ -1,3 +1,6 @@
+
+<img width="1111" height="627" alt="image" src="https://github.com/user-attachments/assets/668db74b-edbe-4837-b3ca-f9e624e887eb" />
+
 User sends query → User Process forwards it to Server Process.
 Parsing happens:
 Syntax check Semantic check Privileges check
