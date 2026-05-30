@@ -121,6 +121,8 @@ create tablespace myprod datafile '/u01/app/oracle/oradata/SHADB/myprod01.dbf' s
 31. Create another user with your first name and Set myprod as default tablespace
 <img width="948" height="122" alt="image" src="https://github.com/user-attachments/assets/93b0e0cf-62ce-4d67-b8fe-80d8a90b026f" />
 
+<img width="948" height="141" alt="image" src="https://github.com/user-attachments/assets/cd47a0b8-403d-402c-bbd8-00810e570aa2" />
+
 32. Give system privileges permission to user
 <img width="661" height="102" alt="image" src="https://github.com/user-attachments/assets/e44e186d-820f-41a8-addd-aaf9f938131d" />
 
