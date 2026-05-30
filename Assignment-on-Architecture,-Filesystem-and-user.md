@@ -97,8 +97,39 @@
 
 <img width="560" height="210" alt="image" src="https://github.com/user-attachments/assets/ea5786e5-3041-48b6-bbc6-dbb3175379aa" />
 
+25. Create tablespace myprod and datafile myprod01.dbf
+create tablespace myprod datafile '/u01/app/oracle/oradata/SHADB/myprod01.dbf' size 10M;
+
+<img width="483" height="137" alt="image" src="https://github.com/user-attachments/assets/801e96da-8cc5-4a7f-91e9-d64eebb01f42" />
+
+26. Create user SHA
+<img width="505" height="162" alt="image" src="https://github.com/user-attachments/assets/bf7d4788-409e-4536-9181-2b9b7c3979a1" />
+
+27. Give quota 2GB to user SHA
+<img width="497" height="165" alt="image" src="https://github.com/user-attachments/assets/1553f388-27d2-460e-b4e3-f02f02c29fe8" />
+
+28. Increase the quota size 2GB to 5GB
+<img width="587" height="138" alt="image" src="https://github.com/user-attachments/assets/46cae4c7-b547-448f-9911-25fcd38a8329" />
+
+29. Give system permission to user SHA
+<img width="533" height="152" alt="image" src="https://github.com/user-attachments/assets/36581731-865d-41b9-bf1f-76f8a7c52195" />
 
 
+30. Drop the user SHA
+![Uploading image.png…]()
+
+
+
+31. Create another user with your first name and Set myprod as default tablespace
+32. Give system privileges permission to user
+33. Give select, Insert privileges of Employees table to your name user
+34. Change the password of your name user
+35. How to unlock user
+36. How to check user login time
+37. how to check user last login time
+38. How to check users object privileges
+39. How to check users system privileges
+40. How to check active and inactive session
 
 
 
