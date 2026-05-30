@@ -116,13 +116,18 @@ create tablespace myprod datafile '/u01/app/oracle/oradata/SHADB/myprod01.dbf' s
 
 
 30. Drop the user SHA
-![Uploading image.png…]()
-
-
+<img width="533" height="152" alt="image" src="https://github.com/user-attachments/assets/10b26c6f-17bd-429d-b9b7-1c2ba996bc1d" />
 
 31. Create another user with your first name and Set myprod as default tablespace
+<img width="948" height="122" alt="image" src="https://github.com/user-attachments/assets/93b0e0cf-62ce-4d67-b8fe-80d8a90b026f" />
+
 32. Give system privileges permission to user
+<img width="661" height="102" alt="image" src="https://github.com/user-attachments/assets/e44e186d-820f-41a8-addd-aaf9f938131d" />
+
+
 33. Give select, Insert privileges of Employees table to your name user
+<img width="702" height="125" alt="image" src="https://github.com/user-attachments/assets/cd46a88d-599e-461d-b98b-6273b8610fc0" />
+
 34. Change the password of your name user
 35. How to unlock user
 36. How to check user login time
